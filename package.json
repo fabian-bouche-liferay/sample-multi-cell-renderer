@@ -1,0 +1,36 @@
+{
+	"dependencies": {
+		"@liferay/js-api": "0.6.0",
+		"react": "16.12.0",
+    	"react-dom": "16.12.0"
+	},
+	"description": "Delay Frontend Data Set Cell Renderer",
+	"devDependencies": {
+		"vite": "^6.1.1"
+	},
+	"eslintConfig": {
+	"extends": [
+		"react-app",
+		"react-app/jest"
+	]
+	},	  
+	"name": "delay-cell-fds-cell-renderer",
+	"scripts": {
+		"dev": "vite",
+		"build": "vite build --config vite.config.editableDelayCell.js && vite build --config vite.config.editableReasonCell.js",
+		"preview": "vite preview"
+	},
+	"browserslist": {
+		"production": [
+			">0.2%",
+			"not dead",
+			"not op_mini all"
+		],
+		"development": [
+			"last 1 chrome version",
+			"last 1 firefox version",
+			"last 1 safari version"
+		]
+	},	  
+	"version": "0.0.1"
+}

@@ -1,0 +1,11 @@
+assemble:
+    - from: build/static
+      into: static
+delay-minutes-cell-fds-cell-renderer:
+    name: Delay Minutes Cell Frontend Data Set Cell Renderer
+    type: fdsCellRenderer
+    url: editableDelayCell/assets/editableDelayCell-*.js
+delay-reason-cell-fds-cell-renderer:
+    name: Delay Reason Cell Frontend Data Set Cell Renderer
+    type: fdsCellRenderer
+    url: editableReasonCell/assets/editableReasonCell-*.js
